@@ -21,25 +21,21 @@ while respecting actuator and safety constraints.
 
 ## Model
 
-State:
+State variable:
 
-- \( C \): Tank dye concentration
+- C: dye concentration in the mixing tank
 
 Manipulated variable:
 
-- \( u_d \): Dye pump duty cycle
+- u_d: dye pump duty cycle
 
 Disturbance:
 
-- \( u_w \): Water pump duty cycle step change
+- u_w: water pump duty cycle (step increase)
 
 Dynamics:
 
-\[
-\frac{dC}{dt} = \frac{F_d}{V}(C_d - C) - \frac{F_w}{V}C
-\]
-
----
+dC/dt = (Fd/V)*(Cd - C) - (Fw/V)*C
 
 ## Results
 
