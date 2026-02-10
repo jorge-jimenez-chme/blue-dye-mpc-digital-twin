@@ -15,7 +15,7 @@ while respecting actuator and safety constraints.
 - Actuator constraints (pump duty cycle bounds)
 - Measured disturbance feedforward (water flow step)
 - Safety constraints on minimum concentration
-- Built using **CasADi** and **do-mpc**
+- Built using CasADi and do-mpc
 
 ---
 
@@ -41,7 +41,7 @@ dC/dt = (Fd/V)*(Cd - C) - (Fw/V)*C
 
 ### MPC Concentration Tracking
 
-![MPC Concentration](plots/mpc_C.png)
+![MPC Concentration](plots/comparison_plot.png)
 
 ### Pump Duty Response
 
